@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>生物化学复习 · 一站式冲刺</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"/>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script>
+tailwind.config={darkMode:"class",theme:{extend:{colors:{
+ "ink":"#1c2540","ink-soft":"#e9edf5","paper":"#f6f5f0","paper-ink":"#2a3550",
+ "eye":"#0f1b17","eye-card":"#152a22","eye-ink":"#d6f0e2","accent":"#3b82f6",
+ "accent-2":"#f59e0b","good":"#10b981","bad":"#ef4444"}}}};
+</script>
+<style>
+ body{transition:background-color .3s,color .3s}
+ .theme-light{background:#f6f5f0;color:#2a3550}
+ .theme-dark{background:#0b0f1a;color:#e9edf5}
+ .theme-eye{background:#0f1b17;color:#d6f0e2}
+ .theme-light .card,.theme-light .panel{background:#fff}
+ .theme-dark .card,.theme-dark .panel{background:#1a2236}
+ .theme-eye .card,.theme-eye .panel{background:#152a22}
+ .card{border-radius:1rem;box-shadow:0 1px 3px rgba(0,0,0,.08);transition:transform .15s}
+ .flip-card{perspective:1200px}
+ .flip-inner{transform-style:preserve-3d;transition:transform .5s;position:relative}
+ .flip-card.flipped .flip-inner{transform:rotateY(180deg)}
+ .flip-face{backface-visibility:hidden;position:absolute;inset:0;border-radius:1rem}
+ .flip-back{transform:rotateY(180deg)}
+ .mermaid{display:flex;justify-content:center}
+ .mermaid svg{max-width:100%}
+ @media print{.no-print{display:none!important} .card{box-shadow:none;border:1px solid #ccc} .panel{box-shadow:none}}
+</style>
+</head>
+<body class="theme-light">
+<div class="max-w-6xl mx-auto px-4 py-6">
+ <!-- 顶部模块状态 -->
+ <div id="module-banner" class="mb-4 text-sm panel p-3 rounded-lg no-print"></div>
+ <!-- 主题切换 + 视图导航 -->
+ <div class="flex flex-wrap items-center gap-2 mb-5 no-print">
+  <h1 class="text-xl font-bold mr-auto">🧬 生物化学复习冲刺</h1>
+  <button id="theme-toggle" class="px-3 py-1.5 rounded-lg bg-accent text-white text-sm">🌙 深色</button>
+  <nav id="view-nav" class="flex gap-1">
+   <button data-view="cards" class="view-btn px-3 py-1.5 rounded-lg text-sm bg-accent text-white">考点卡片</button>
+   <button data-view="interact" class="view-btn px-3 py-1.5 rounded-lg text-sm">概念互作</button>
+   <button data-view="quiz" class="view-btn px-3 py-1.5 rounded-lg text-sm">题库刷题</button>
+   <button data-view="cheatsheet" class="view-btn px-3 py-1.5 rounded-lg text-sm">考前速查表</button>
+  </nav>
+ </div>
+ <!-- 视图 1: 考点卡片 -->
+ <section id="view-cards" class="view">
+  <div class="flex flex-wrap gap-2 mb-4 no-print" id="card-filters"></div>
+  <div id="card-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+ </section>
+ <!-- 视图 2: 概念互作 -->
+ <section id="view-interact" class="view hidden">
+  <p class="text-sm opacity-70 mb-3">点击卡片翻转查看「概念互作」说明与关联概念；关联概念可在右侧抽屉打开。</p>
+  <div class="flex gap-4">
+   <div id="interact-grid" class="flex-1 grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+   <aside id="drawer" class="hidden w-80 panel p-4 rounded-lg no-print overflow-y-auto" style="max-height:70vh"></aside>
+  </div>
+ </section>
+ <!-- 视图 3: 题库刷题 -->
+ <section id="view-quiz" class="view hidden">
+  <div class="flex flex-wrap gap-2 mb-4 no-print" id="quiz-filters"></div>
+  <div id="quiz-area" class="panel p-5 rounded-lg"></div>
+  <div class="mt-4 no-print"><button id="quiz-prev" class="px-3 py-1.5 rounded-lg bg-paper text-sm disabled:opacity-40">上一题</button>
+   <span id="quiz-progress" class="mx-3 text-sm opacity-60"></span>
+   <button id="quiz-next" class="px-3 py-1.5 rounded-lg bg-paper text-sm disabled:opacity-40">下一题</button></div>
+ </section>
+ <!-- 视图 4: 考前速查表 -->
+ <section id="view-cheatsheet" class="view hidden">
+  <div class="flex flex-wrap items-center gap-2 mb-4 no-print">
+   <input id="cheat-search" class="px-3 py-1.5 rounded-lg panel text-sm w-64" placeholder="搜索速查表关键词…">
+   <button id="cheat-print" class="px-3 py-1.5 rounded-lg bg-accent text-white text-sm">🖨 导出PDF（打印）</button>
+  </div>
+  <div id="cheat-list" class="space-y-4"></div>
+ </section>
+</div>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
+let ALL={cards:[],tables:[],chapters:[]};
+let THEME=localStorage.getItem("biochem_theme")||"light";
+function applyTheme(t){THEME=t;localStorage.setItem("biochem_theme",t);document.body.className="theme-"+t;
+ const b=$("#theme-toggle");b.textContent=(t==="dark"?"☀️ 亮色":(t==="eye"?"🌙 深色":"🌙 深色"));b.classList.remove("bg-accent","bg-paper","text-white");
+ if(t==="light"){b.classList.add("bg-accent","text-white")}else{b.classList.add("bg-paper")}}
+applyTheme(THEME);$("#theme-toggle").onclick=()=>{applyTheme(THEME==="light"?"dark":(THEME==="dark"?"eye":"light"))};
+</script>
+</body>
+</html>
