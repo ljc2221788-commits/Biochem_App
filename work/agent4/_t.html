@@ -1,0 +1,29 @@
+<script>
+let ALL={cards:[],tables:[],chapters:[]};
+async function loadAll(){
+ const files=[["./data/static.json","static"],["./data/metabolism.json","metabolism"],["./data/genetics.json","genetics"],["./data/quiz.json","quiz"]];
+ const res=await Promise.all(files.map(async f=>{try{const r=await fetch(f[0]);if(!r.ok)throw 0;return [f[1],await r.json()];}catch(e){return [f[1],null];}}));
+ const data={};res.forEach(([k,v])=>data[k]=v);
+ ALL={cards:[],tables:[],chapters:[]};
+ if(data.static){ALL.chapters=data.static.chapters;
+  data.static.chapters.forEach(ch=>ch.sections.forEach(sec=>{sec.cards.forEach(c=>ALL.cards.push(Object.assign({},c,{chapter:ch.title,src:"static"})));sec.tables.forEach(t=>ALL.tables.push(t));}));}
+ if(data.metabolism){data.metabolism.cards.forEach(c=>ALL.cards.push(Object.assign({},c,{chapter:c.chapter,src:"metabolism"})));(data.metabolism.comparison_tables||[]).forEach(t=>ALL.tables.push(t));}
+ if(data.genetics){data.genetics.cards.forEach(c=>ALL.cards.push(Object.assign({},c,{chapter:c.chapter,src:"genetics"})));(data.genetics.comparison_tables||[]).forEach(t=>ALL.tables.push(t));}
+ ALL.questions=data.quiz?(data.quiz.questions||[]):[];
+ renderBanner(data);renderAll();
+}
+function renderBanner(d){
+ const names={static:"静态卡片(1-6章)",metabolism:"代谢卡(8-11章)",genetics:"遗传卡(13-14章)",quiz:"题库"};
+ const ok=Object.keys(d).filter(k=>d[k]).map(k=>names[k]);
+ const miss=Object.keys(d).filter(k=>!d[k]).map(k=>names[k]);
+ document.getElementById("module-banner").innerHTML="<span class=\"font-bold\">已加载：</span> "+ok.join(" · ")+(miss.length?" <span class=\"opacity-60\">(缺: "+miss.join(", ")+"，不影响使用)</span>":"");
+}
+function renderAll(){renderCardFilters();renderQuizFilters();renderCheat();renderQuizStart();}
+document.querySelectorAll(".view-btn").forEach(b=>b.onclick=()=>{
+ document.querySelectorAll(".view").forEach(v=>v.classList.add("hidden"));
+ document.getElementById("view-"+b.dataset.view).classList.remove("hidden");
+ document.querySelectorAll(".view-btn").forEach(x=>x.classList.remove("bg-accent","text-white"));b.classList.add("bg-accent","text-white");
+ if(b.dataset.view==="cards")renderCardGrid();
+ if(b.dataset.view==="interact")renderInteractGrid();
+ if(b.dataset.view==="quiz")renderQuizStart();
+});

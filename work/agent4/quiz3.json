@@ -1,0 +1,709 @@
+{
+ "questions": [
+  {
+   "id": "q_s13_01",
+   "type": "choice",
+   "chapter": "第10章 脂质代谢",
+   "question": "脂肪酸合成复合物I释放的终产物通常是：",
+   "options": [
+    "A. 油脂",
+    "B. 亚麻油酸",
+    "C. 硬脂酸",
+    "D. 软脂酸"
+   ],
+   "answer": "C",
+   "explanation": "脂肪酸合成酶复合物释放的终产物通常是棕榈酸（C16:0，饱和脂肪酸）。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s13_02",
+   "type": "choice",
+   "chapter": "第10章 脂质代谢",
+   "question": "下列关于脂肪酸从头合成的叙述错误的一项是：",
+   "options": [
+    "A. 利用乙酰-CoA作为起始复合物",
+    "B. 仅生成短于或等于16碳原子的脂肪酸",
+    "C. 需要中间生产物丙二酰基CoA",
+    "D. 主要在线粒体内进行"
+   ],
+   "answer": "D",
+   "explanation": "脂肪酸从头合成主要在胞质内进行，而不是线粒体内。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s13_03",
+   "type": "choice",
+   "chapter": "第10章 脂质代谢",
+   "question": "膦酰-CoA的β-氧化过程顺序是：",
+   "options": [
+    "A. 脱氢，加水，再脱氢，加水",
+    "B. 脱氢，脱水，再脱氢，硫解",
+    "C. 脱氢，加水，再脱氢，硫解",
+    "D. 水合，脱氢，再加水，硫解"
+   ],
+   "answer": "B",
+   "explanation": "β-氧化每轮循环包括：脱氢、水合（加水）、再脱氢、硫解。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s13_04",
+   "type": "choice",
+   "chapter": "第8章 新陈代谢总论与生物氧化",
+   "question": "缺乏维生素B2时，β-氧化过程中哪一个中间产物会受到阻碍：",
+   "options": [
+    "A. 脂肪酰-CoA",
+    "B. β-酮酰-CoA",
+    "C. L-β-羟酰酰-CoA",
+    "D. 顺式双键中间体"
+   ],
+   "answer": "C",
+   "explanation": "维生素B2是FAD前体，缺乏影响酰基CoA脱氢酶催化的首步脱氢反应。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s13_05",
+   "type": "choice",
+   "chapter": "第10章 脂质代谢",
+   "question": "脂肪酸合成时，将乙酰-CoA从线粒体转运至胞液的是：",
+   "options": [
+    "A. 三羧酸循环",
+    "B. 乙酸循环",
+    "C. 柠檬酸穿梭",
+    "D. 糖酵甘油穿梭作用"
+   ],
+   "answer": "C",
+   "explanation": "乙酰-CoA与草酰乙酸合成柠檬酸，经柠檬酸穿梭转运至胞液，再由柠檬酸裂解酶释放乙酰-CoA。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s13_06",
+   "type": "choice",
+   "chapter": "第10章 脂质代谢",
+   "question": "酰基载体蛋白含有：",
+   "options": [
+    "A. 赖氨酸",
+    "B. 叶酸",
+    "C. 泛酸",
+    "D. 钴胺素"
+   ],
+   "answer": "C",
+   "explanation": "ACP通过其肽链上的赖氨酸ε-氨基与泛酸基共价结合，携带酰基中间体。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s13_07",
+   "type": "choice",
+   "chapter": "第10章 脂质代谢",
+   "question": "乙酰-CoA羧化酶所催化反应的产物是：",
+   "options": [
+    "A. 丙二酰酰-CoA",
+    "B. 丙酸-CoA",
+    "C. 乙酰乙酰-CoA",
+    "D. 琥珀酸-CoA"
+   ],
+   "answer": "A",
+   "explanation": "乙酰-CoA羧化酶催化乙酰-CoA羧化生成丙二酰-CoA，是脂肪酸合成限速酶。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s13_08",
+   "type": "choice",
+   "chapter": "第8章 新陈代谢总论与生物氧化",
+   "question": "乙酸-CoA羧化酶的辅助因子是：",
+   "options": [
+    "A. 抗坏血酸",
+    "B. 生物素",
+    "C. 叶酸",
+    "D. 泛酸"
+   ],
+   "answer": "B",
+   "explanation": "乙酰-CoA羧化酶是生物素依赖型酶，生物素作为载体固定CO2。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s14_01",
+   "type": "choice",
+   "chapter": "第14章 RNA的生物合成",
+   "question": "喘气核苷酸的氨基酸为：",
+   "options": [
+    "A. 甘氨酸、天冬氨酸、谷氨酸",
+    "B. 甘氨酸、天冬氨酸、谷氨酰胺",
+    "C. 甘氨酸、天冬酰胺、谷氨酰胺",
+    "D. 蛋氨酸、天冬氨酸、谷氨酸"
+   ],
+   "answer": "B",
+   "explanation": "嘌呤核苷酸（喘气核苷酸IMP）合成需要甘氨酸、天冬氨酸和谷氨酰胺等作为前体。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s14_02",
+   "type": "choice",
+   "chapter": "第14章 RNA的生物合成",
+   "question": "喘气核苷酸的主要合成途径中首先完成合成的是：",
+   "options": [
+    "A. AMP",
+    "B. GMP",
+    "C. IMP",
+    "D. XMP",
+    "E. CMP"
+   ],
+   "answer": "C",
+   "explanation": "嘌呤核苷酸合成先合成喘气核苷酸（IMP），再分别转化为AMP和GMP。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s14_03",
+   "type": "choice",
+   "chapter": "第14章 RNA的生物合成",
+   "question": "生成脱氧核苷酸时，核糖转变为脱氧核糖发生在：",
+   "options": [
+    "A. 核苷酸水平",
+    "B. 核苷水平",
+    "C. 核苷酸核苷水平"
+   ],
+   "answer": "B",
+   "explanation": "核糖核苷酸还原酶作用于核苷二磷酸（NDP）水平，将核糖还原为脱氧核糖。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s14_04",
+   "type": "choice",
+   "chapter": "第14章 RNA的生物合成",
+   "question": "下列核苷酸中，直接参与喘气和嘌呤核苷酸合成的是：",
+   "options": [
+    "A. 天冬氨酸",
+    "B. 谷氨酰胺",
+    "C. 甘氨酸",
+    "D. 谷氨酸"
+   ],
+   "answer": "ABC",
+   "explanation": "喘气核苷酸合成直接使用甘氨酸、谷氨酰胺、天冬氨酸等作为前体。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s14_05",
+   "type": "choice",
+   "chapter": "第14章 RNA的生物合成",
+   "question": "喘气环中的N2来自：",
+   "options": [
+    "A. 天冬氨酸",
+    "B. 谷氨酰胺",
+    "C. 甲酰盐",
+    "D. 甘氨酸"
+   ],
+   "answer": "A",
+   "explanation": "嘌呤环中的N1来源于天冬氨酸。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s14_06",
+   "type": "choice",
+   "chapter": "第14章 RNA的生物合成",
+   "question": "啮啮环的质子来源于：",
+   "options": [
+    "A. 天冬氨酸 天冬酰胺",
+    "B. 天冬氨酸 氨甲酰磷酸",
+    "C. 氨甲酰磷酸 天冬酰胺",
+    "D. 甘氨酸 甲酰盐"
+   ],
+   "answer": "A",
+   "explanation": "嘧啶核苷酸合成中，啮啶环的氮和质子主要来源于天冬氨酸和谷氨酰胺/天冬酰胺。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s15_01",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "抑制DNA原链用于诱导酶，下列因素哪一种为最佳诱导物：",
+   "options": [
+    "A. 哺乳盐",
+    "B. 光照",
+    "C. 亚硝酸盐",
+    "D. 水分"
+   ],
+   "answer": "C",
+   "explanation": "亚硝酸盐可作为诱变剂/诱导物，用于诱导酶的产生。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s15_02",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "固氮酶描述中，哪一项不正确：",
+   "options": [
+    "A. 固氮酶是由铁蛋白白质构成的杂聚蛋白",
+    "B. 固氮酶是由铁硫蛋白质和铁花黄素构成的聚聚蛋白",
+    "C. 固氮酶活性中心含高价Fe原子和S2离子",
+    "D. 固氮酶具有高度专一性，只对N2起还原作用"
+   ],
+   "answer": "C",
+   "explanation": "固氮酶活性中心含铁和钼（FeMo cofactor），并非简单的高价Fe原子和S2离子。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s15_03",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "一般认为植物中运输已凝氨的普遍方式是：",
+   "options": [
+    "A. 经谷氨酰胺合成酶作用",
+    "B. 经冬天氨酸合成酶作用",
+    "C. 经氨酰胺环形成贮藏",
+    "D. 与有机酸结合成盐"
+   ],
+   "answer": "A",
+   "explanation": "植物中NH3同化主要通过谷氨酰胺合成酶将NH3固定为谷氨酰胺进行运输和贮藏。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s15_04",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "对于植物来说 NH3 同化的主要途径是：",
+   "options": [
+    "A. 氨基甲酰磷酸",
+    "B. 谷氨酸-谷氨酰胺循环",
+    "C. 叶酸",
+    "D. 四氨叶酸"
+   ],
+   "answer": "B",
+   "explanation": "植物NH3同化主要经谷氨酸合成酶（GS）和谷氨酸合成酶/谷氨酰胺合成酶循环（GS-GOGAT途径）。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s15_05",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "一氨单位的载体是：",
+   "options": [
+    "A. 叶酸",
+    "B. 四氨叶酸",
+    "C. 生物素",
+    "D. 焦磷酸腺苷素"
+   ],
+   "answer": "B",
+   "explanation": "四氢叶酸（THF）是一氨基单位（一氨单位）的载体。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s15_06",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "代谢过程中，可作为活性甲基的直接供体是：",
+   "options": [
+    "A. 甲硫氨酸",
+    "B. S-腺苷甲酸",
+    "C. 甘氨酸",
+    "D. 胆碱"
+   ],
+   "answer": "B",
+   "explanation": "S-腺苷甲硫氨酸（SAM）是体内主要的活性甲基供体。（选项B应为S-腺苷甲硫氨酸笔误。）",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s15_07",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "在鸟氨酸循环中，尿素由下列哪种物质水解而得：",
+   "options": [
+    "A. 鸟氨酸",
+    "B. 乳酸酸",
+    "C. 精氨酸",
+    "D. 精氨酰矩酸"
+   ],
+   "answer": "C",
+   "explanation": "精氨酸在精氨酸酶催化下水解生成尿素和鸟氨酸。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s15_08",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "糖分解代谢中α-酮戊酸由转氨基作用可产生的氨基酸为：",
+   "options": [
+    "A. 苯丙氨酸、甘氨酸、谷氨酸",
+    "B. 甲硫氨酸、天冬氨酸、半胱氨酸",
+    "C. 谷氨酸、天冬氨酸、丙氨酸",
+    "D. 天冬氨酸、精氨酸、赖氨酸"
+   ],
+   "answer": "C",
+   "explanation": "α-酮戊酸转氨基生成谷氨酸；草酰乙酸转氨基生成天冬氨酸；丙酮酸转氨基生成丙氨酸。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s16_01",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "谷丙转氨酶的辅基是：",
+   "options": [
+    "A. 吡哆醛磷酸",
+    "B. FMN",
+    "C. FAD",
+    "D. TPP"
+   ],
+   "answer": "A",
+   "explanation": "转氨酶（包括谷丙转氨酶）的辅酶为吡哆醛磷酸（PLP，维生素B6衍生物）。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s16_02",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "存在于植物叶绿体中和绿液中的硝酸还原酶是：",
+   "options": [
+    "A. NADH",
+    "B. HCO3-",
+    "C. FAD",
+    "D. NAD+"
+   ],
+   "answer": "A",
+   "explanation": "植物硝酸还原酶可利用NADH（或NADPH）作为电子供体将硝酸还原为亚硝酸。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s16_03",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "植物生长激素吲哚-3-乙酸可由氨基酸脱羧生成一步转变而成，该种氨基酸是：",
+   "options": [
+    "A. 丙氨酸",
+    "B. 色氨酸",
+    "C. 组氨酸",
+    "D. 精氨酸"
+   ],
+   "answer": "B",
+   "explanation": "吲哚-3-乙酸（IAA）由色氨酸经脱羧生成吟哒胺，再氧化生成。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s16_04",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "可作为一碳基团供体的氨基酸有许多，下列所给出的氨基酸中哪一种则不可能提供一碳基团：",
+   "options": [
+    "A. 丝氨酸",
+    "B. 甘氨酸",
+    "C. 甲硫氨酸",
+    "D. 丙氨酸"
+   ],
+   "answer": "D",
+   "explanation": "丙氨酸的碳骨架为3碳，不直接提供一氨基单位；丝氨酸、甘氨酸、甲硫氨酸（经SAM）可参与一氨基单位代谢。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s16_05",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "谷氨酸甘氨酸可能共参与下列物质合成的是：",
+   "options": [
+    "A. 丝氨酸",
+    "B. 喘气酸",
+    "C. 喹啉酸",
+    "D. 叶绿素"
+   ],
+   "answer": "B",
+   "explanation": "谷氨酸与甘氨酸等可参与谷胱甘肽/喘喘油等合成，选项B喘气酸应为喘喘油酸相关物质。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s16_06",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "下列过程不能脱去氨基的是：",
+   "options": [
+    "A. 联合脱氨基作用",
+    "B. 氧化脱氨基作用",
+    "C. 喘啶转胺酶循环",
+    "D. 转氨基作用"
+   ],
+   "answer": "C",
+   "explanation": "喘啶（吡哆醛）转胺酶循环属于转氨基作用，不是脱氨基作用。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s17_01",
+   "type": "choice",
+   "chapter": "第15章 DNA复制",
+   "question": "真核生物RNA聚合酶III的产物是：",
+   "options": [
+    "A. mRNA",
+    "B. hnRNA",
+    "C. rRNA",
+    "D. srRNA和tRNA"
+   ],
+   "answer": "D",
+   "explanation": "真核生物RNA聚合酶III主要转录tRNA、5S rRNA、snRNA等小RNA。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s17_02",
+   "type": "choice",
+   "chapter": "第15章 DNA复制",
+   "question": "合成后无需进行转录后加工修饰就具有生物活性的RNA是：",
+   "options": [
+    "A. rRNA",
+    "B. rRNA",
+    "C. 原核细胞mRNA",
+    "D. 真核细胞mRNA"
+   ],
+   "answer": "C",
+   "explanation": "原核生物mRNA通常不需要5帽、3poly(A)或剪接等加工，可直接翻译。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s17_03",
+   "type": "choice",
+   "chapter": "第15章 DNA复制",
+   "question": "DNA聚合酶III的主要功能是：",
+   "options": [
+    "A. 填补缺口",
+    "B. 连接闪缺片段",
+    "C. 聚合作用",
+    "D. 损伤修复"
+   ],
+   "answer": "C",
+   "explanation": "DNA聚合酶III是原核生物DNA复制的主要延伸酶，负责DNA链的聚合合成。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s17_04",
+   "type": "choice",
+   "chapter": "第15章 DNA复制",
+   "question": "DNA复制的成物是：",
+   "options": [
+    "A. dNTP",
+    "B. NTP",
+    "C. dNDP",
+    "D. NMP"
+   ],
+   "answer": "A",
+   "explanation": "DNA复制利用脱氧核糖核酸三磷酸（dNTP）作为底物，经脱氢核苷酸二磷酸释放合成DNA。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s17_05",
+   "type": "choice",
+   "chapter": "第15章 DNA复制",
+   "question": "下列哪一项不属于逆转录酶的功能：",
+   "options": [
+    "A. 以RNA为模板合成DNA",
+    "B. 以DNA为模板合成DNA",
+    "C. 解解RNA-DNA杂交分子中的RNA链",
+    "D. 指导合成RNA"
+   ],
+   "answer": "D",
+   "explanation": "逆转录酶具有RNA依赖的DNA聚合酶、DNA依赖的DNA聚合酶和RNase H活性，不具有指导合成RNA的功能。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s17_06",
+   "type": "choice",
+   "chapter": "第14章 RNA的生物合成",
+   "question": "下列密码子中，终止密码子是：",
+   "options": [
+    "A. UUA",
+    "B. UGA",
+    "C. UGU",
+    "D. UAU"
+   ],
+   "answer": "B",
+   "explanation": "三个终止密码子为UAA、UAG、UGA。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s18_01",
+   "type": "choice",
+   "chapter": "第17章 蛋白质生物合成",
+   "question": "下列反应密码子中能与密码子UAC配对的是：",
+   "options": [
+    "A. AUG",
+    "B. AUI",
+    "C. ACU",
+    "D. GUA"
+   ],
+   "answer": "A",
+   "explanation": "密码子UAC与反密码子AUG（反向互补）配对。（注：mRNA密码子按5→3，tRNA反密码子为3→5；配对为反向互补。）",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s18_02",
+   "type": "choice",
+   "chapter": "第17章 蛋白质生物合成",
+   "question": "下列有关密码子的叙述，错误的一项是：",
+   "options": [
+    "A. 密码子具有简并性",
+    "B. 密码子是三个核苷酸组成的三个密码子",
+    "C. 密码子具有普遍性",
+    "D. 密码子不重叠"
+   ],
+   "answer": "B",
+   "explanation": "选项B表述混乱，不是正确的密码子特征；密码子特征包括：三个核苷酸一个密码子、指定性、简并性、无间隔、不重叠、普遍性等。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s18_03",
+   "type": "choice",
+   "chapter": "第17章 蛋白质生物合成",
+   "question": "关于核糖体叙述不恰当的一项是：",
+   "options": [
+    "A. 核糖体由大小两个亚基组成",
+    "B. 核糖体含rRNA和蛋白质",
+    "C. 核糖体只有结构功能，无催化活性",
+    "D. 肽基转移酶活性位于大亚基"
+   ],
+   "answer": "C",
+   "explanation": "核糖体大亚基的23S rRNA具有肽基转移酶催化活性（核酶），核糖体具有催化功能。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s19_01",
+   "type": "choice",
+   "chapter": "第14章 RNA的生物合成",
+   "question": "原核生物mRNA前体转录后的加工包括哪些内容：",
+   "options": [
+    "A. 加5帽和3poly(A)尾",
+    "B. 剪接内含子",
+    "C. 通常不需要加工，可直接翻译",
+    "D. 甲基化"
+   ],
+   "answer": "C",
+   "explanation": "原核生物mRNA一般不需要5帽、3poly(A)或剪接等真核型加工，可直接用于翻译。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s19_02",
+   "type": "choice",
+   "chapter": "第17章 蛋白质生物合成",
+   "question": "蛋白质合成后加工常见的方式有：",
+   "options": [
+    "A. 裂解",
+    "B. 连接",
+    "C. 修饰（磷酸化、糖基化等）",
+    "D. 以上都是"
+   ],
+   "answer": "D",
+   "explanation": "翻译后加工包括蛋白裂解（如前体蛋白切割）、不同肽段连接、以及磷酸化、糖基化、乙酰化等修饰。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s20_01",
+   "type": "choice",
+   "chapter": "第16章 基因表达调控",
+   "question": "按照操纵子学说，对基因转录起调控作用的是：",
+   "options": [
+    "A. 诱导酶",
+    "B. 阻遏蛋白",
+    "C. RNA聚合酶",
+    "D. DNA聚合酶"
+   ],
+   "answer": "B",
+   "explanation": "在操纵子模型中，阻遏蛋白结合操作子（Operator）阻断RNA聚合酶转录，从而起调控作用。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s21_01",
+   "type": "choice",
+   "chapter": "第8章 新陈代谢总论与生物氧化",
+   "question": "ATP分子中含有：",
+   "options": [
+    "A. 1个高能磷酸键",
+    "B. 2个高能磷酸键",
+    "C. 3个高能磷酸键",
+    "D. 高能酰酯键"
+   ],
+   "answer": "B",
+   "explanation": "ATP中有两个高能磷酸酐键（α-β和β-γ之间），水解可依次释放能量。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s21_02",
+   "type": "choice",
+   "chapter": "第8章 新陈代谢总论与生物氧化",
+   "question": "关于三羧酸循环的叙述正确的是：",
+   "options": [
+    "A. 循环一周可生成4分子NADH",
+    "B. 循环一周可使2个ADP磷酸化生成ATP",
+    "C. 乙酰-CoA可经草酰乙酸进行糖异生",
+    "D. 琥珀酰-CoA是α-酮戊二酸氧化脱羧的产物"
+   ],
+   "answer": "D",
+   "explanation": "α-酮戊二酸经α-酮戊二酸脱氢酶复合体催化氧化脱羧，生成琥珀酰-CoA、CO2和NADH。（动物组织中乙酰-CoA不能净糖异生；TCA一周产3 NADH、1 FADH2、1 GTP/ATP。）",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s21_03",
+   "type": "choice",
+   "chapter": "第9章 糖代谢",
+   "question": "D-葡萄糖和D-果糖是：",
+   "options": [
+    "A. 顺式异构",
+    "B. 反式异构",
+    "C. 左旋异构",
+    "D. 右旋异构"
+   ],
+   "answer": "D",
+   "explanation": "D-葡萄糖和D-果糖均属D族糖（异构糖，具体为立体异构/构造异构），选项D右旋异构最接近D族概念。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s21_04",
+   "type": "choice",
+   "chapter": "第8章 新陈代谢总论与生物氧化",
+   "question": "调节三羧酸循环运转最主要的酶是：",
+   "options": [
+    "A. 柠檬酸合成酶",
+    "B. 异柠檬酸脱氢酶",
+    "C. α-酮戊二酸脱氢酶",
+    "D. 苹果酸脱氢酶"
+   ],
+   "answer": "B",
+   "explanation": "异柠檬酸脱氢酶是三羧酸循环的限速酶/主要调节酶，受ADP、Ca2+激活，受NADH、ATP抑制。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s21_05",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "由氨基酸生成糖的过程称为：",
+   "options": [
+    "A. 糖异生",
+    "B. 糖原分解",
+    "C. 糖酵解",
+    "D. 磷酸戊糖途径"
+   ],
+   "answer": "A",
+   "explanation": "糖异生是从非糖物质（如氨基酸、乳酸、丙酮酸、甘油）合成葡萄糖的过程。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s21_06",
+   "type": "choice",
+   "chapter": "第10章 脂质代谢",
+   "question": "脂酰-CoA的β-氧化过程顺序是：",
+   "options": [
+    "A. 脱氢，加水，再脱氢，加水",
+    "B. 脱氢，脱水，再脱氢，硫解",
+    "C. 脱氢，加水，再脱氢，硫解",
+    "D. 水合，脱氢，再加水，硫解"
+   ],
+   "answer": "B",
+   "explanation": "β-氧化每轮：脱氢（生成反式Δ2-双烯酰-CoA）→ 水合 → 再脱氢（生成3-酮酰-CoA）→ 硫解（裂解为乙酰-CoA）。选项B表述最接近标准四步。",
+   "source": "生物化学试题库2026.pdf"
+  },
+  {
+   "id": "q_s21_07",
+   "type": "choice",
+   "chapter": "第4章 氨基酸与蛋白质的合成",
+   "question": "体内氮的主要去路是：",
+   "options": [
+    "A. 形成谷氨酰酰胺",
+    "B. 形成氨盐排出体外",
+    "C. 形成尿素排出体外",
+    "D. 形成非必需氨基酸"
+   ],
+   "answer": "C",
+   "explanation": "哺乳动物体内多余氮主要经尿素循环转化为尿素经尿液排出。",
+   "source": "生物化学试题库2026.pdf"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "1 绪论-2026.pdf": {
+    "pages": 50,
+    "chars": 8897,
+    "out": "D:\\Biochem_App\\work\\agent1\\1_绪论-2026.txt"
+  },
+  "第2章 蛋白质-2026.pdf": {
+    "pages": 118,
+    "chars": 20429,
+    "out": "D:\\Biochem_App\\work\\agent1\\第2章_蛋白质-2026.txt"
+  },
+  "第3章 核酸.pdf": {
+    "pages": 59,
+    "chars": 7060,
+    "out": "D:\\Biochem_App\\work\\agent1\\第3章_核酸.txt"
+  },
+  "第4章 糖类的结构与功能－1.pdf": {
+    "pages": 35,
+    "chars": 4399,
+    "out": "D:\\Biochem_App\\work\\agent1\\第4章_糖类的结构与功能－1.txt"
+  },
+  "第5章 脂类和生物膜-2026.pdf": {
+    "pages": 28,
+    "chars": 3574,
+    "out": "D:\\Biochem_App\\work\\agent1\\第5章_脂类和生物膜-2026.txt"
+  },
+  "第6章 酶 (2026).pdf": {
+    "pages": 93,
+    "chars": 13598,
+    "out": "D:\\Biochem_App\\work\\agent1\\第6章_酶__2026_.txt"
+  }
+}
